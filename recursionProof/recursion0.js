@@ -19,7 +19,7 @@ function roll(){
             return [captchaStringLength0, captchaStringLength1];
         }
     } else {
-        console.log("The more times an untruth are repeated, the more it is believed.");
+        console.log("The more times an untruth is repeated, the more it is believed.");
         return [captchaStringLength0, captchaStringLength1];
     }
 }
