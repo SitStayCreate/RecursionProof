@@ -18,8 +18,8 @@ export function RandomInt(lowerBound, range){
 
 function handleRangeErrors(range){
     // Range cannot be less than 0
-    if(range < 0){
-        return 0;
+    if(range < 1){
+        return 1;
     } else {
         return range;
     }
