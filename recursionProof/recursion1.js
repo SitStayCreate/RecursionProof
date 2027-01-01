@@ -8,7 +8,7 @@ function roll(){
         console.log("Roll again");
         roll();
     } else {
-        console.log("Finsihed");
+        console.log("Finished");
         return [captchaStringLength0, captchaStringLength1];
     }
 }
